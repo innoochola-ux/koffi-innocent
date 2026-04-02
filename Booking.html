@@ -1,0 +1,130 @@
+    <html>
+    <head>
+        <title>Booking</title>
+    </head>
+	<style>
+		body {
+			margin: 5;
+			font-family: Arial, Helvetica, sans-serif;
+		}
+		.topnav {
+			overflow: hidden;
+			background-color:black;
+		}
+		.topnav a {
+			float: left;
+			color: #f2f2f2;
+			text-align: center;
+			padding: 14px 16px;
+			text-decoration: none;
+			font-size: 17px;
+		}
+		.topnav a:hover {
+			background-color:teal;
+			color: black;
+		}
+		footer {
+            display: flex;
+            justify-content: space-around;
+            background-color: #333;
+            color: #fff;
+            padding: 20px;
+        }
+
+        .column {
+            width: 27%;
+        }
+
+        p {
+            font-size: 16px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        ul {
+            list-style-type: none;
+            padding: 0;
+        }
+
+        li {
+            margin-bottom: 5px;
+        }
+	
+	</style>
+	
+    <body bgcolor="Teal">
+		<div class="topnav">
+        <img src="imageg.jpg" align="left">
+    <h1 align="center"><font color="white">BOMAH HOTEL GULU</font></h1>
+    <a href="home.html">Home</a>
+    <a href="About us.html">About us</a>
+    <a href="Gallery.html">Gallery</a>
+    <a href="Booking.html">Booking</a>
+    <a href="contact.html">Contact</a><br>
+</div>
+
+<h1 align="center"><font color="yellow">ROOM BOOKING</font></h1><br>
+
+<form method="post" action="/submit-booking">
+  <center>
+    <form method="post" action="/submit-booking">
+		<label for="name">Name:</label>
+		<input type="text" id="name" name="name" required>
+	  
+		<label for="email">Email:</label>
+		<input type="email" id="email" name="email" required>
+	  
+		<label for="checkin">Check-in Date:</label>
+		<input type="date" id="checkin" name="checkin" required>
+	  
+		<label for="checkout">Check-out Date:</label>
+		<input type="date" id="checkout" name="checkout" required>
+	  
+		<label for="roomtype">Room Type:</label>
+		<select id="roomtype" name="roomtype">
+          <option value="">-- Select Room --</option>
+		  <option value="single">Single</option>
+		  <option value="double">Double</option>
+          <button type="submit">Submit Booking</button>
+		</select>
+	  
+		
+
+	</form>
+	</center>	
+
+ <footer>
+        <div class="column">
+            <p><u><font color="sky blue">Company</font></u></p>
+            <ul>
+                <li>About Us</li>
+                <li>Careers</li>
+                <li>Privacy Policy</li>
+                <li>Contact Us</li>
+            </ul>
+        </div>
+
+        <div class="column">
+            <p><u><font color="sky blue">Learn</font></u></p>
+            <ul>
+                <li>Marketing</li>
+                <li>Housekeeping</li>
+                <li>Languages</li>
+                <li>Customer service</li>
+                <li>Managements</li>
+            </ul>
+        </div>
+
+        <div class="column">
+            <p><u><font color="sky blue">Practice</font></u></p>
+            <ul>
+                <li>Company-wise</li>
+                <li>Topic-wise</li>
+                <li>Contests</li>
+                <li>Subjective Questions</li>
+            </ul>
+        </div>
+    </footer>
+
+</body>
+</html>
